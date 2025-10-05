@@ -1,0 +1,14 @@
+ body {
+            font-family: 'Inter', sans-serif;
+        }
+        .weather-icon {
+            font-size: 8rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }

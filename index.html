@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Checker</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome CDN for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-violet-500 via-purple-500 to-indigo-500 min-h-screen flex flex-col items-center justify-center p-4">
+    
+    <h1 class="text-white text-5xl font-extrabold mb-8 text-shadow-lg drop-shadow-lg">Weather App</h1>
+
+    <div class="weather-container bg-white p-8 rounded-3xl shadow-2xl w-full max-w-md backdrop-blur-md bg-opacity-80 transition-all duration-500 ease-in-out transform hover:scale-105">
+        <!-- Search Section -->
+        <div class="search-box flex items-center gap-2 mb-6">
+            <input type="text" id="cityInput" placeholder="Enter city name..." class="flex-grow p-3 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all duration-300">
+            <button id="searchBtn" class="bg-purple-600 text-white p-3 rounded-full hover:bg-purple-700 transition-all duration-300 shadow-lg">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+        <!-- Message/Error Section -->
+        <div id="messageBox" class="text-center text-red-500 font-semibold mb-4 hidden">
+            <p id="messageText">Please enter correct city name</p>
+        </div>
+
+        <!-- Weather Results Section (hidden by default) -->
+        <div id="weatherResult" class="text-center animate-fade-in hidden">
+            <h2 id="cityName" class="text-4xl font-bold text-gray-800 mb-2"></h2>
+            
+            <i id="weatherIcon" class="fas weather-icon text-purple-600 mb-4"></i>
+            
+            <h3 id="weatherCondition" class="text-3xl font-semibold text-gray-700 mb-4"></h3>
+            
+            <div class="grid grid-cols-3 gap-4 text-center">
+                <!-- Temperature Card -->
+                <div class="bg-purple-50 p-4 rounded-xl shadow-inner border border-purple-100 transition-transform transform hover:scale-105">
+                    <i class="fas fa-thermometer-half text-red-500 text-2xl mb-2"></i>
+                    <p class="text-lg font-medium text-gray-700">Temp</p>
+                    <p id="temperature" class="text-xl font-bold text-gray-800"></p>
+                </div>
+                <!-- Humidity Card -->
+                <div class="bg-blue-50 p-4 rounded-xl shadow-inner border border-blue-100 transition-transform transform hover:scale-105">
+                    <i class="fas fa-water text-blue-500 text-2xl mb-2"></i>
+                    <p class="text-lg font-medium text-gray-700">Humidity</p>
+                    <p id="humidity" class="text-xl font-bold text-gray-800"></p>
+                </div>
+                <!-- Wind Speed Card -->
+                <div class="bg-green-50 p-4 rounded-xl shadow-inner border border-green-100 transition-transform transform hover:scale-105">
+                    <i class="fas fa-wind text-green-500 text-2xl mb-2"></i>
+                    <p class="text-lg font-medium text-gray-700">Wind</p>
+                    <p id="windSpeed" class="text-xl font-bold text-gray-800"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="absolute bottom-4 text-center w-full text-gray-600 text-sm opacity-70">
+       <p style="color: blue;"> Created by: Sameena Soudagar</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
